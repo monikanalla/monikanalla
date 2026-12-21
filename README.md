@@ -35,6 +35,20 @@ I'm a Computer Science student specializing in Data Science, passionate about ex
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
 
+---
+
+## 📊 GitHub Analytics
+
+<p align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=monikanalla&show_icons=true&theme=tokyonight&hide_border=true&title_color=A855F7&icon_color=A855F7" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=monikanalla&theme=tokyonight&hide_border=true&ring=A855F7&fire=A855F7&currStreakLabel=A855F7" />
+</p>
+
+
+
 
 ### 🚀 What I'm Working On
 
