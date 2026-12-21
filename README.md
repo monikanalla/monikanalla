@@ -1,6 +1,10 @@
 # Hey, I'm Nalla Monika! 👋
 
-### Aspiring Data Scientist | Python Developer | Data Enthusiast
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=Aspiring+Data+Scientist;Python+%26+Data+Analytics+Enthusiast;Exploring+Machine+Learning+%26+AI;Turning+Data+into+Insights" />
+</p>
+
 
 I'm a Computer Science student specializing in Data Science, passionate about exploring data, discovering patterns, and turning information into meaningful insights.
 
