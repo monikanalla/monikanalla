@@ -48,6 +48,25 @@ I'm a Computer Science student specializing in Data Science, passionate about ex
 </p>
 
 
+---
+
+## 🚀 Featured Projects
+
+### 📺 Netflix Data Analysis
+**Tools:** Power BI | Data Cleaning | Data Visualization
+
+- Created an interactive dashboard to explore Netflix content.
+- Analyzed content distribution, genres, countries and release trends.
+- Designed visual insights to understand the Netflix catalogue.
+
+### 🛒 Retail Sales Analysis
+**Tools:** Python | Pandas | NumPy | Matplotlib
+
+- Working on exploratory data analysis of retail sales data.
+- Exploring sales patterns and business insights.
+- Practicing data cleaning, aggregation and visualization.
+
+
 
 
 ### 🚀 What I'm Working On
